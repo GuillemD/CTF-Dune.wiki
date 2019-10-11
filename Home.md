@@ -15,7 +15,8 @@ We wanted our level to be accessible for beginners, but also to have special fea
 CTF-levels have to often be symmetrical to create equal circumstances for both teams. For this reason, it was also a challenge to create a level that didn’t benefit camping, or some other specific type of gameplay. We also needed to have a map that was simple enough to progress backwards, because the player carrying the flag often has to move facing the opposite direction. On top of this, we had to carefully plan the locations of spawn-points, power ups and weapons. These attributes together with the placement of assets greatly impact the player-experience of the map, possibly creating another unfair power balance. Visiting our sources for this assignment we also learned that levels should not have too much height-difference, but the player still shouldn’t be able to see the end of the map from the other side. In addition to this, level designers should not go haywire with decorations since it hinders the maps readability and lowers the frame rate. However, each team’s side of the map should be indicated with colors in subtle but noticeable ways, for example with small lights or other colored objects. 
 
 The challenges with our design were related to the theme we chose, and were mostly technical. Our level is located in a desert, therefore the sand terrain turned out to be difficult to create. In addition to this, the ready-made asset catalogue was quite limited. Since we did not have time to model our own geometry, our aesthetic choices were narrowed down by this. 
-Initial prototype (techniques and processes)
+
+## Initial prototype (techniques and processes)
 We started our design process with deciding our theme, and then proceeded to make sketches on paper. Looking at references from popular Unreal Tournament maps, such as Facing Worlds, we arrived at the early concept of the level, which ended up changing quite a lot when brought to life in the editor in the whiteboxing stage. However, the core of the design with the castle in the middle stayed the same since we felt like it provided a variety of interesting gameplay elements.    
 
 ## Iteration (narrative explanation + playtests)
@@ -24,6 +25,7 @@ Our initial paper prototype consisted of the basic CTF three lane layout, the ca
 The Base has the highest points in the map therefore this enforces high range weapon gameplay while the Castle is a closed space which favours close range combat.
 
 So the first steps we took, to have a fast whitebox reference was to implement both of those buildings. We started with the Castle, and when it was done we proceeded to playtest it individually.
+![](https://github.com/GuillemD/CTF-Dune/blob/master/img/Castle2.PNG)
 
 ### Internal Playtest 1 - Castle (1v1)
 **Environment to playtest**: Central Structure (Castle) with two floors.
@@ -43,6 +45,7 @@ The dimensions of the space, even though it is to be played with close ranged we
 
 After that, we replicated that with the first version of the Base. In this case, the combat wasn’t the important part of the playtest. Instead, we focused on initial weapon options, timing, potential flag placements…
 
+![](https://github.com/GuillemD/CTF-Dune/blob/master/img/Base_1.PNG)
 
 ### Internal Playtest 2 - Base (Navigation flow)
 **Environment to playtest**: Team Base and sniper tower.
@@ -65,6 +68,7 @@ The ground floor room is too open (no cover) but teleporting to first floor feel
 
 After testing both structures, we added a basic map layout trying to achieve the verticality  with the dunes and also having the lane layout set up.
 
+![](https://github.com/GuillemD/CTF-Dune/blob/master/img/MapLayout03_Base1.PNG)
 
 ### Map test 
 
@@ -97,6 +101,8 @@ The inside of the ground floor now has a wall dividing it. The central part of t
 The weapons you can find in the base are: link gun, shock rifle, sniper, rocket launcher. All of them are medium to high range weapons.
 We also added 4 spawn positions: one in the right side (looking to the middle of the map) in front of the link gun, one in the back side in front of an armor pack and two in the left side.
 
+![](https://github.com/GuillemD/CTF-Dune/blob/master/img/Base2_outside.PNG)
+
 **Castle**:
 
 One of the main changes here was replacing the Pick up in the middle. In the previous iteration it was a weapon, so players had to fight for the flak cannon which would give a good advantage in close quarter combat. The issue was that previously there was no other weapon on the way there to be able to fight for that with the necessary conditions (only link gun was easy to use inside). So now, the Pick up is a UDamage. There are two flak cannons placed below the stairs for each team, and there are grenade launcher on the first floor. Also, the orientation and dimensions of the stairs and upper floor changed. There is still the possibility of jumping from one platform to the other. We also added lateral cover in the first floor, so it’s more difficult to get shot from outside the castle while you are battling inside.
@@ -105,6 +111,8 @@ Continuing with the cover aspect, we added two half rooms in the ground floor, w
 **Map Layout**: 
 
 For the map, we added lateral walls, and also some initial lane cover on each lane and a small detour on the sides with a pack of armor. We also added a minigun in the way to the castle and health packs covered on different places.
+
+![](https://github.com/GuillemD/CTF-Dune/blob/master/img/MapLayout_v2.PNG)
 
 ### Playtest 3 - Overall combat + flow
 **Environment to playtest**: New castle, new bases + new map cover.
@@ -125,6 +133,10 @@ With the current amount of cover in the side lanes, it is easy to pick players u
 In this final iteration, we looked for geometry to build the external walls that would look natural enough to not break the theme. Also adding horizon geometry to fill the map space when in an elevated position. Cover in the map is now in form of desert rocks, statues and ammo crates.
 
 Both bases have their correspondent colours in the floor/ceiling. Also, there are two flags in the castle to guide the orientation of the player when in that central structure.
+
+![](https://github.com/GuillemD/CTF-Dune/blob/master/img/Version3-1.PNG)
+
+![](https://github.com/GuillemD/CTF-Dune/blob/master/img/version3-castle.PNG)
 
 ## Reflection & Conclusions
 Reflecting on the process of making this map, it’s evident that the time constraints affected the final product, as with any project. Also the lack of prior experience with Unreal shows in some parts, as we probably could have done some things easier and faster.  However, hopefully we accomplished to make some parts work gameplay-wise, though we won’t know what other players will think until we have outsiders doing some playtesting. 
